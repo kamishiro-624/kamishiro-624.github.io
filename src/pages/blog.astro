@@ -1,7 +1,6 @@
 ---
 import Navbar from '../components/navbar.astro';
 import BlogCard from '../components/blog/blog-card.astro';
-const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 
 import placeholder from '../assets/kami-profile.png';
 
@@ -13,6 +12,7 @@ import '../styles/global.css';
 <html>
 <head>
     <title>Kamishiro - Blog</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 </head>
 
 <body class="bg-[#faf5ff] mx-7 sm:mx-20 my-20">
@@ -26,7 +26,7 @@ import '../styles/global.css';
             title="Salutations, Everyone!" 
             description="This is my first blog post on this website." 
             image={placeholder.src}
-            href=`${base}/blog/1`
+            href=`/blog/1`
             date="DEC 11, 2026"
         />
 
@@ -34,7 +34,7 @@ import '../styles/global.css';
             title="Devlog #1: Current Projects" 
             description="A quick summary of what I'm working on right now." 
             image={placeholder.src}
-            href=`${base}/blog/2`
+            href=`/blog/2`
             date="DEC 14, 2026"
         />
     </div>

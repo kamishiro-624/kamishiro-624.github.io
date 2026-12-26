@@ -1,24 +1,18 @@
 ---
-const base = import.meta.env.BASE_URL.replace(/\/$/, "");
-
 const pages = [
-  { name: "Home", url: `${base}/` },
-  { name: "Projects", url: `${base}/projects` },
-  { name: "About", url: `${base}/about` },
-  { name: "Contact", url: `${base}/contact` },
-  { name: "Blog", url: `${base}/blog` },
+  { name: "Home", url: "/" },
+  { name: "Projects", url: "/projects" },
+  { name: "About", url: "/about" },
+  { name: "Contact", url: "/contact" },
+  { name: "Blog", url: "/blog" },
 ];
 
-const homeUrl = `${base}/`;
 const rawPath = Astro.url.pathname;
-const currentPath =
-  rawPath === homeUrl || rawPath === base
-    ? homeUrl
-    : rawPath.replace(/\/$/, "");
+const currentPath = rawPath === "/" ? "/" : rawPath.replace(/\/$/, "");
 ---
 
 <nav class="flex items-center justify-between bg-[#faf5ff] p-4">
-  <a href={homeUrl} class="text-lg font-bold text-[#1b1824]">
+  <a href="/" class="text-lg font-bold text-[#1b1824]">
     kamishiro.dev
   </a>
 
@@ -56,8 +50,8 @@ const currentPath =
   >
     {pages.map((item, index) => {
       const isActive =
-        item.url === homeUrl
-          ? currentPath === homeUrl
+        item.url === "/"
+          ? currentPath === "/"
           : currentPath === item.url || currentPath.startsWith(`${item.url}/`);
 
       return (

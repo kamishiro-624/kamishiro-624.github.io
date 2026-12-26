@@ -6,5 +6,4 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
   site: 'https://kamishiro-624.github.io',
-  base: '/kamishiro-dev',
 });
