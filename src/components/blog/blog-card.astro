@@ -2,7 +2,7 @@
 const { title, description, image, href, date = "MMM DD, YYYY" } = Astro.props;
 ---
 
-<a href={href} class="group flex flex-col md:flex-row items-center gap-6 p-4 rounded-2xl bg-[#faf5ff] border border-[#e2d9f3] shadow-sm transition-all duration-300 hover:bg-[#fffbeb] hover:border-[#c4b5fd] hover:-translate-y-2 hover:shadow-md w-full overflow-hidden">
+<a href={href} class="group flex flex-col md:flex-row items-start md:items-center gap-6 p-4 rounded-2xl bg-[#faf5ff] border border-[#e2d9f3] shadow-sm transition-all duration-300 hover:bg-[#fffbeb] hover:border-[#c4b5fd] hover:-translate-y-2 hover:shadow-md w-full overflow-hidden">
     <div class="w-full sm:w-44 h-44 rounded-xl overflow-hidden shrink-0">
         <img 
             src={image} 
@@ -11,7 +11,7 @@ const { title, description, image, href, date = "MMM DD, YYYY" } = Astro.props;
         />
     </div>
     
-    <div class="flex flex-col justify-center min-w-0 flex-1">
+    <div class="flex flex-col justify-center min-w-0 flex-1 pl-2">
         <span class="text-xs font-semibold uppercase tracking-wider text-[#6b5e7a] mb-1">
             {date}
         </span>
@@ -19,7 +19,7 @@ const { title, description, image, href, date = "MMM DD, YYYY" } = Astro.props;
         <h2 class="text-xl font-bold text-[#1b1824]">
             {title}
         </h2>
-        <p class="text-[#6b5e7a] mt-2 text-sm line-clamp-2">
+        <p class="text-[#6b5e7a] mt-2 text-sm line-clamp-2 w-full">
             {description}
         </p>
 
